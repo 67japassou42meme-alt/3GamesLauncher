@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "3Games Mobile",
+    "slug": "3gameslauncher",
+    "version": "1.0.0",
+    "scheme": "3gamesmobile",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.bielzzaz.threegames"
+    }
+  }
+}
